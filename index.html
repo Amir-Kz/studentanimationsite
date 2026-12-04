@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دیزنی‌لند | سرزمین انیمیشن نوجوانان</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-orbs"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+
+<header class="topbar" id="topbar">
+  <div class="brand">
+    <span class="logo-dot">DL</span>
+    <div>
+      <b>دیزنی‌لند</b>
+      <small>سرزمین انیمیشن • 10 تا 14 سال</small>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="#hero" class="active">خانه</a>
+    <a href="#rows">انیمیشن‌ها</a>
+    <a href="#why">چرا دیزنی‌لند؟</a>
+    <a href="#dl-app">دانلود</a>
+  </nav>
+  <div class="actions">
+    <div class="searchbox">
+      <input id="searchInput" placeholder="جست‌وجوی انیمیشن... مثل موانا">
+      <span class="s-icon">⌕</span>
+    </div>
+    <button class="btn-login" onclick="toast('به‌زودی وارد دنیای دیزنی‌لند میشی! ✨')">ورود</button>
+    <button class="burger" id="burger">☰</button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#hero">خانه</a><a href="#rows">انیمیشن‌ها</a><a href="#why">چرا دیزنی‌لند؟</a><a href="#dl-app">دانلود</a>
+</nav>
+
+<!-- HERO SLIDER FULL WIDTH -->
+<section class="hero" id="hero">
+  <div class="slides" id="slides"></div>
+  <button class="arrow prev" id="prevBtn" aria-label="قبلی">‹</button>
+  <button class="arrow next" id="nextBtn" aria-label="بعدی">›</button>
+  <div class="dots" id="dots"></div>
+  <div class="hero-bottom-fade"></div>
+</section>
+
+<div class="ribbon">
+  <div class="ribbon-track">
+    <span>✨ فقط انیمیشن ✨ دوبله فارسی ✨ مناسب 10 تا 14 سال ✨ دانلود راحت ✨ بدون تبلیغ ✨ فقط انیمیشن ✨ دوبله فارسی ✨ مناسب 10 تا 14 سال ✨ دانلود راحت ✨</span>
+    <span>✨ فقط انیمیشن ✨ دوبله فارسی ✨ مناسب 10 تا 14 سال ✨ دانلود راحت ✨ بدون تبلیغ ✨ فقط انیمیشن ✨ دوبله فارسی ✨ مناسب 10 تا 14 سال ✨ دانلود راحت ✨</span>
+  </div>
+</div>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="why-head">
+    <span class="pill">چرا دیزنی‌لند؟</span>
+    <h2>چون دیزنی‌لند با <em>بهترین انیمیشن‌ها</em> آشناست!</h2>
+    <p>ما فقط انیمیشن داریم؛ گلچین‌شده، دوبله‌شده و مخصوص نوجوان‌های ۱۰ تا ۱۴ سال. نه فیلم حوصله‌سربَر، نه چیز بچه‌گانه خیلی کوچولو. دقیقاً همون چیزی که تو دوست داری!</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card c1">
+      <div class="ico">🎬</div>
+      <h3>فقط انیمیشن واقعی</h3>
+      <p>از شرک و موانا تا بچه‌های بد و کوکو؛ همه پوسترها و داستان‌ها واقعی و اورجینالن. هر هفته انیمیشن جدید اضافه میشه.</p>
+    </div>
+    <div class="why-card c2">
+      <div class="ico">💜</div>
+      <h3>ساخته‌شده برای ۱۰ تا ۱۴ سال</h3>
+      <p>نه خیلی بچه‌گانه، نه خیلی بزرگسال. ماجراجویی، کمدی و فانتزی با درجه سنی مشخص و خلاصه داستان کامل قبل از دانلود.</p>
+    </div>
+    <div class="why-card c3">
+      <div class="ico">⬇️</div>
+      <h3>خلاصه + دانلود سریع</h3>
+      <p>اول خلاصه داستان رو بخون، بعد با یک کلیک با کیفیت دلخواه و دوبله فارسی دانلود کن. مثل نتفلیکس، ولی صورتی و باحال!</p>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b>+۱۲</b><span>انیمیشن محبوب</span></div>
+    <div><b>۱۰۰٪</b><span>دوبله فارسی</span></div>
+    <div><b>۱۰ تا ۱۴</b><span>رده سنی طلایی</span></div>
+    <div><b>۴K</b><span>کیفیت پوسترها</span></div>
+  </div>
+</section>
+
+<!-- FILTER -->
+<section class="filterbar">
+  <div class="filters" id="filters">
+    <button class="f active" data-f="all">همه</button>
+    <button class="f" data-f="comedy">کمدی 😂</button>
+    <button class="f" data-f="adventure">ماجراجویی 🗺️</button>
+    <button class="f" data-f="fantasy">فانتزی ✨</button>
+    <button class="f" data-f="new">جدیدها 🆕</button>
+  </div>
+</section>
+
+<!-- NETFLIX ROWS -->
+<main id="rows"></main>
+
+<!-- APP / DOWNLOAD BANNER -->
+<section class="dl-banner" id="dl-app">
+  <div class="dl-text">
+    <span class="pill light">دانلود برای همه انیمیشن‌ها فعاله!</span>
+    <h2>هر انیمیشن = خلاصه داستان + دکمه دانلود</h2>
+    <p>روی هر کارت بزن، خلاصه‌اش رو بخون، کیفیت رو انتخاب کن (480p تا 1080p) و دانلود کن. همه نسخه‌ها دوبله فارسی و مناسب سن تو هستن.</p>
+    <div class="dl-steps">
+      <div><b>۱</b> انتخاب پوستر</div>
+      <div><b>۲</b> خواندن خلاصه</div>
+      <div><b>۳</b> دانلود ⬇️</div>
+    </div>
+  </div>
+  <div class="dl-art">
+    <img src="posters/moana2.jpg" alt="موانا">
+    <img src="posters/badguys1.jpg" class="f1" alt="بچه‌های بد">
+    <img src="posters/shrek1.jpg" class="f2" alt="شرک">
+  </div>
+</section>
+
+<footer>
+  <div class="f-grid">
+    <div>
+      <b class="f-brand">💖 دیزنی‌لند</b>
+      <p>سایت اختصاصی انیمیشن برای نوجوانان ۱۰ تا ۱۴ سال. طراحی مدرن، دیجیتال و پرانرژی با رنگ‌های صورتی، بنفش و هلویی.</p>
+    </div>
+    <div>
+      <b>دسترسی سریع</b>
+      <a href="#hero">اسلایدر ویژه</a><a href="#rows">همه انیمیشن‌ها</a><a href="#why">چرا دیزنی‌لند؟</a>
+    </div>
+    <div>
+      <b>محبوب‌ترین‌ها</b>
+      <a href="#" onclick="openModal('bad1');return false;">بچه‌های بد ۱</a>
+      <a href="#" onclick="openModal('shrek1');return false;">شرک ۱</a>
+      <a href="#" onclick="openModal('moana2');return false;">موانا ۲</a>
+    </div>
+  </div>
+  <small>© دیزنی‌لند نوجوانان • پوسترها متعلق به استودیوهای DreamWorks ،Disney و Pixar است و فقط برای معرفی استفاده شده.</small>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modalBg">
+  <div class="modal" role="dialog">
+    <button class="m-close" id="mClose">✕</button>
+    <div class="m-grid">
+      <div class="m-poster"><img id="mImg" src="" alt=""><span class="m-age" id="mAge"></span></div>
+      <div class="m-body">
+        <span class="pill" id="mGenre"></span>
+        <h2 id="mTitle"></h2>
+        <div class="m-meta" id="mMeta"></div>
+        <p class="m-story" id="mStory"></p>
+        <div class="m-quals" id="mQuals"></div>
+        <button class="btn-dl-big" id="mDl">⬇ دانلود با دوبله فارسی</button>
+        <small class="m-note">با کلیک روی دانلود، لینک نمایشی فعال می‌شود (نسخه دمو برای طراحی سایت).</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
